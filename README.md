@@ -43,6 +43,12 @@ Raw Data → Cleaning → Feature Engineering → Normalization → K-Means Clus
 - Improved interpretability of student performance patterns
 
 ---
+## Future Improvements
+Integrate real-time data pipeline
+Deploy model as API
+Add dashboard for visualization
+
+--- 
 
 ## How to Run
 ```bash
@@ -50,3 +56,5 @@ git clone https://github.com/Lucky4766/student-risk-segmentation-kmeans.git
 cd student-risk-segmentation-kmeans
 pip install -r requirements.txt
 python main.py
+
+---
